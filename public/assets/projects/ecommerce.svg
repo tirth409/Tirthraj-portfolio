@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="100%" stop-color="#0D192C"/>
+    </linearGradient>
+    <linearGradient id="acc4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <circle cx="650" cy="360" r="160" fill="#06B6D4" fill-opacity="0.1"/>
+  <rect x="64" y="48" width="672" height="354" rx="16" fill="#0B1324" stroke="#1E293B" stroke-width="2"/>
+  <rect x="64" y="48" width="672" height="44" rx="16" fill="#111C33"/>
+  <rect x="92" y="62" width="100" height="16" rx="6" fill="url(#acc4)"/>
+  <circle cx="690" cy="70" r="10" fill="#3B82F6" fill-opacity="0.3" stroke="#3B82F6"/>
+  <!-- Featured Product + Catalog -->
+  <rect x="92" y="114" width="380" height="262" rx="12" fill="#111A30" stroke="#1E293B"/>
+  <rect x="112" y="134" width="340" height="140" rx="8" fill="#172340"/>
+  <rect x="112" y="290" width="180" height="14" rx="4" fill="#F1F5F9"/>
+  <rect x="112" y="314" width="260" height="10" rx="4" fill="#64748B"/>
+  <rect x="112" y="338" width="120" height="24" rx="8" fill="url(#acc4)"/>
+
+  <rect x="492" y="114" width="216" height="122" rx="12" fill="#111A30" stroke="#1E293B"/>
+  <rect x="510" y="132" width="180" height="54" rx="6" fill="#172340"/>
+  <rect x="510" y="198" width="110" height="10" rx="4" fill="#E2E8F0"/>
+  <rect x="510" y="216" width="70" height="10" rx="4" fill="#38BDF8"/>
+
+  <rect x="492" y="254" width="216" height="122" rx="12" fill="#111A30" stroke="#1E293B"/>
+  <rect x="510" y="272" width="180" height="54" rx="6" fill="#172340"/>
+  <rect x="510" y="338" width="120" height="10" rx="4" fill="#E2E8F0"/>
+  <rect x="510" y="356" width="70" height="10" rx="4" fill="#3B82F6"/>
+</svg>
